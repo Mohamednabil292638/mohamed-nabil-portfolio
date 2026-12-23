@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
       "AI & ML Builder"
     ],
     location: "Bengaluru, India",
-    fullLocation: "Bengaluru, Karnataka, India",
+    fullLocation: "Marathahalli, Bengaluru, Karnataka · Open to Relocation",
     timezone: "Asia/Kolkata",
     email: "mohamednabils2026@gmail.com",
     phone: "+91 90434 31844",
@@ -23,7 +23,7 @@ window.PORTFOLIO_DATA = {
     github: "https://github.com/Mohamednabil292638",
     linkedin: "https://www.linkedin.com/in/mohamed-nabil-s-950104308/",
     portfolio: "https://mohamed-nabil-portfolio-blond.vercel.app/",
-    resumeUrl: "./resume/Mohamed_Nabil_Resume.pdf",
+    resumeUrl: "./resume/Mohamed_Nabil_Resume.pdf?v=20261223",
     greetings: [
       "Vanakkam, I'm",
       "Assalamu Alaikum, I'm",
@@ -81,6 +81,7 @@ window.PORTFOLIO_DATA = {
       "Python Developer",
       "AI / ML Developer",
       "Generative AI Developer",
+      "Graduate Engineer Trainee",
       "Junior Data Engineer"
     ]
   },
@@ -259,18 +260,18 @@ window.PORTFOLIO_DATA = {
       accent: "#db2777",
       accentSoft: "#fce7f3",
       tagline: "Takes a traditional wholesale garment shop online — easy browsing & bulk orders.",
-      summary: "A responsive wholesale garments storefront live on Netlify, designed for retailers and bulk buyers to browse men's and ladies' wear smoothly. Paired with a dedicated Playwright TypeScript test suite and full-stack Spring Boot + MySQL blueprint.",
+      summary: "A wholesale garments e-commerce platform built for retailers and bulk buyers — featuring a responsive storefront, Controller-Service-Repository backend design with 33+ REST API endpoints and 10+ JPA entities, order/payment workflows, and Playwright TypeScript E2E tests.",
       metrics: [
         { val: "LIVE", label: "Netlify Site" },
-        { val: "E2E QA", label: "Playwright TS" },
-        { val: "Mobile", label: "Responsive UI" },
-        { val: "Wholesale", label: "Bulk Flows" }
+        { val: "33+", label: "REST APIs" },
+        { val: "10+", label: "JPA Entities" },
+        { val: "E2E QA", label: "Playwright TS" }
       ],
       highlights: [
         "Live, fast product catalogue covering men's wear, ladies' wear & wholesale.",
+        "Backend design covers 33+ REST endpoints, 10+ JPA entities, minimum order validation & payments.",
         "Dedicated companion repo with Playwright TypeScript Page Object tests.",
-        "Clean layered architecture design (React → Spring Boot REST → MySQL).",
-        "Simple enquiry and product detail flow built for real small-business buyers."
+        "Clean layered architecture (React → Spring Boot REST → JPA/Hibernate → MySQL)."
       ],
       architecture: [
         "Storefront UI",
@@ -508,7 +509,7 @@ window.PORTFOLIO_DATA = {
   certifications: [
     { title: "Java Full Stack Developer Training", issuer: "QSpiders · Marathahalli, Bengaluru", emoji: "☕", color: "#fde68a" },
     { title: "Advanced SQL", issuer: "Great Learning Academy", emoji: "🗄️", color: "#bbf7d0" },
-    { title: "Advanced Excel", issuer: "Itronix Solutions", emoji: "📗", color: "#bfdbfe" },
+    { title: "Advanced Excel", issuer: "Microsoft / Itronix Solutions", emoji: "📗", color: "#bfdbfe" },
     { title: "AI Python & Data Analytics", issuer: "Pantech", emoji: "🤖", color: "#fbcfe8" },
     { title: "Web Development", issuer: "Alpha Tech Academy", emoji: "🌐", color: "#ddd6fe" }
   ]
