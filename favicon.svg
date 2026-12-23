@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#168a4d" stroke="#141414" stroke-width="4"/>
+  <rect x="7" y="7" width="56" height="56" rx="16" fill="#141414" opacity="0.22"/>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#168a4d" stroke="#141414" stroke-width="4"/>
+  <text x="32" y="41" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="25" fill="#f7c52b" stroke="#141414" stroke-width="1.2">MN</text>
+  <circle cx="51" cy="14" r="5.5" fill="#f2542d" stroke="#141414" stroke-width="2.5"/>
+</svg>
