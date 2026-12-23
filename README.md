@@ -1,80 +1,25 @@
-# Mohamed Nabil S - Personal Developer Portfolio
+# Mohamed Nabil S. — Interactive Portfolio (v2)
 
-A modern, startup-level personal portfolio website designed for Mohamed Nabil S, a Frontend Developer and AI/Data Science Graduate. 
+A playful, modern, **notebook-paper neobrutalist** developer portfolio built with clean HTML5, CSS3, and Vanilla ES6+ JavaScript — zero build tools required!
 
-This project features a premium "dark luxury" UI with glassmorphism elements, gold accents, and smooth animations, built specifically to attract recruiters and showcase professional projects.
+## What's Inside
 
-## 🚀 Features
+- **Interactive Hero**: Figma-style selection box around the headline, cycling regional greetings, live Bengaluru IST clock, **9 draggable stickers** (with `localStorage` persistence + Reset button), and a **cursor-tracking cartoon portrait** with tap-for-jokes speech bubbles.
+- **About Section**: Two curated real photos framed as tilted Polaroids with washi tape, a spiral-bound notepad with a **Real Talk ↔ Serious** bio switcher, folded-corner stat sticky notes, and clickable experience/education tickets.
+- **Top 5 Builds (Yellow Highway)**: Scroll-driven illustrated **scooter rider** driving along a curved highway road (with **Honk & Boost!** button + optional Web Audio horn), **3D Coverflow carousel**, full `<dialog>` **Case Study Deep Dive** modals (architecture flow, metrics, model benchmark table), and a filterable **More Cool Builds** grid.
+- **Skill Toolbox**: Color-coded cards combining **Devicon brand logos + emojis**, high-contrast badges for dark icons, and click-to-see-where-it's-used feedback.
+- **Experience, Education & Certifications**: Rubber-stamped timeline for Zephyr Tech & Livestream Technologies, folded sticky notes for B.Tech AI & DS (CGPA 7.50) and target roles, plus a certification badge shelf.
+- **Contact Postcard**: Custom Bengaluru scooter editorial illustration, one-click Copy Email with confetti burst, direct Email / WhatsApp / Call / Resume / LinkedIn / GitHub actions (no fake forms!), and a steaming chai easter egg.
+- **Bonus Delight**: Light Notebook Paper ↔ Dark Blueprint theme switcher, `Ctrl+K` quick command palette, optional muted-by-default sound effects (`SFX`), and Konami code confetti surprise.
 
-- **Modern Dark Luxury UI**: Deep navy/black background with premium gold accent highlights.
-- **Glassmorphism Design**: Semi-transparent frosted glass cards and elements (`backdrop-filter`).
-- **Fully Responsive**: Mobile-first design that looks great on desktops, tablets, and smartphones.
-- **Smooth Animations**: Integrated scroll reveal animations using the `IntersectionObserver` API.
-- **Semantic HTML5**: Clean, accessible, and SEO-friendly markup.
-- **Pure CSS3 & Vanilla JavaScript**: No heavy frameworks like Bootstrap, ensuring optimal performance and load times.
-- **Interactive Elements**: 
-  - Sticky navigation bar
-  - Mobile hamburger menu
-  - Floating WhatsApp chat button
-  - Scroll-to-top functionality
-  - Dynamic scroll progress bar
-  - Form submission state handling
+## Preview Locally
 
-## 📁 Project Structure
-
-```text
-mohamed-nabil-portfolio/
-│
-├── index.html                  # Main HTML file
-├── css/
-│   └── style.css               # Styling and Design System
-├── js/
-│   └── script.js               # Interactivity and Animations
-├── images/                     # Image Assets (Needs to be populated)
-│   ├── profile/
-│   ├── projects/
-│   ├── skills/
-│   ├── icons/
-│   └── logo/
-├── assets/                     # Other general assets
-├── resume/
-│   └── Mohamed_Nabil_Resume.pdf # Resume PDF
-└── README.md                   # Project Documentation
+```powershell
+python -m http.server 8099
 ```
 
-## 🛠️ Technologies Used
+Then open `http://localhost:8099`.
 
-- **Frontend**: HTML5, CSS3
-- **Scripting**: Vanilla JavaScript (ES6+)
-- **Typography**: Google Fonts ('Inter', 'Outfit')
-- **Icons**: FontAwesome 6
+## Updating `D:\mohamed-nabil-portfolio` & Deploying
 
-## ⚙️ Getting Started
-
-To view the website locally, simply clone the repository and open the `index.html` file in any modern web browser. 
-
-No build tools or local servers are strictly required, though a tool like VS Code's "Live Server" extension is recommended for the best development experience.
-
-```bash
-git clone <repository-url>
-cd mohamed-nabil-portfolio
-# Open index.html in your browser
-```
-
-## 📝 Configuration Needed Before Deployment
-
-Before deploying this portfolio, ensure you complete the following:
-
-1. **Profile Image**: Replace `images/profile/placeholder.jpg` with a professional photo of yourself.
-2. **Project Images**: Add screenshots of your projects to `images/projects/` and update the paths in `index.html`.
-3. **Resume**: Replace `resume/Mohamed_Nabil_Resume.pdf` with your actual updated resume.
-4. **Links Check**: Verify all GitHub, LinkedIn, and Live Demo links point to the correct URLs.
-
-## 👨‍💻 Author
-
-**Mohamed Nabil S**
-- [GitHub](https://github.com/Mohamednabil292638)
-- [LinkedIn](https://www.linkedin.com/in/mohamed-nabil-950104308)
-
----
-*Built with ❤️ using HTML, CSS, and JS.*
+This project has zero build step and deploys directly to Vercel or Netlify. When moving it into `D:\mohamed-nabil-portfolio`, keep your existing `resume/Mohamed_Nabil_Resume.pdf` and optionally switch the resume URLs in `index.html` and `js/data.js` back to `./resume/Mohamed_Nabil_Resume.pdf`.

@@ -1,491 +1,433 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohamed Nabil S | Developer Portfolio</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Portfolio of Mohamed Nabil S - Frontend Developer & AI/Data Science Graduate building real-world web applications and AI-powered systems.">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- FontAwesome & Devicons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Nabil S. — Java Full Stack & AI/ML Developer</title>
+  <meta name="description" content="Fun, interactive portfolio of Mohamed Nabil S. — Java Full Stack Developer, Spring Boot Backend Engineer & AI/ML Builder from Bengaluru, India." />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#f8f4ea" />
+
+  <!-- Open Graph & Social Previews -->
+  <meta property="og:title" content="Mohamed Nabil S. — Java Full Stack & AI/ML Developer" />
+  <meta property="og:description" content="Explore my top 5 engineering builds, interactive toolbox, AI & Spring Boot projects, and say hi!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mohamed-nabil-portfolio-blond.vercel.app/" />
+  <meta property="og:image" content="./images/office-polaroid.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://mohamed-nabil-portfolio-blond.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Google Fonts: Anton + Figtree + Caveat + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
 </head>
 <body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <!-- Preloader -->
-    <div class="preloader" id="preloader">
-        <div class="loader-content">
-            <span class="loader-logo">MN.</span>
-            <div class="loader-bar">
-                <div class="loader-progress"></div>
-            </div>
-        </div>
+  <!-- Fixed Top Navbar -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand" aria-label="Mohamed Nabil Home">MN</a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Journey</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-pill js-open-cmd" title="Quick Menu (Ctrl+K)" aria-label="Open quick command menu">
+          <span class="kbd-hint">Ctrl+K</span>
+        </button>
+        <button type="button" class="icon-pill js-sfx-toggle" aria-pressed="false" title="Toggle playful sound effects">
+          🔇 <span>SFX</span>
+        </button>
+        <button type="button" class="icon-pill js-theme-toggle" aria-pressed="false" title="Switch Paper / Night Blueprint theme">
+          🌙 <span>Night</span>
+        </button>
+        <a href="#contact" class="btn btn-orange btn-sm nav-desktop-cta">LET'S TALK</a>
+        <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">☰</button>
+      </div>
     </div>
+  </header>
 
-    <!-- Custom Cursor -->
-    <div class="cursor-dot" id="cursor-dot"></div>
-    <div class="cursor-outline" id="cursor-outline"></div>
-
-    <!-- Premium Ambient Background -->
-    <div class="ambient-background">
-        <div class="ambient-blob blob-1"></div>
-        <div class="ambient-blob blob-2"></div>
-        <div class="ambient-blob blob-3"></div>
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-label="Mobile menu">
+    <a href="#home" class="nav-link">🏠 Home</a>
+    <a href="#about" class="nav-link">👋 About Me</a>
+    <a href="#work" class="nav-link">🚀 Top 5 Projects</a>
+    <a href="#skills" class="nav-link">🧰 Skills Toolbox</a>
+    <a href="#experience" class="nav-link">🛤️ Experience & Education</a>
+    <a href="#contact" class="btn btn-orange">💌 Let's Talk!</a>
+    <div class="mobile-drawer-row">
+      <button type="button" class="btn btn-yellow btn-sm js-open-recruiter">⚡ 10-Sec Summary</button>
+      <a href="./resume/Mohamed_Nabil_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm">📄 Resume PDF</a>
     </div>
+  </div>
 
-    <!-- 3D Interactive Background -->
-    <canvas id="bg-canvas"></canvas>
+  <main id="main">
+    <!-- ==================== 1. HERO ==================== -->
+    <section id="home" class="hero paper">
+      <!-- Draggable Playful Stickers (Zero text collision!) -->
+      <div class="sticker js-drag s-sparkle" id="s-sparkle" title="Drag me!"></div>
+      <div class="sticker js-drag s-coin" id="s-coin" title="Drag me!"></div>
+      <div class="sticker js-drag s-bot" id="s-bot" title="Drag me!"></div>
+      <div class="sticker js-drag s-java" id="s-java" title="Drag me!"></div>
+      <div class="sticker js-drag s-pencil" id="s-pencil" title="Drag me!"></div>
+      <div class="sticker js-drag s-auto" id="s-auto" title="Drag me!"></div>
+      <div class="sticker js-drag s-chai" id="s-chai" title="Drag me!"></div>
+      <div class="sticker js-drag s-code" id="s-code" title="Drag me!"></div>
 
-    <!-- Scroll Progress Bar -->
-    <div class="scroll-progress" id="scrollProgress"></div>
-
-    <!-- Navigation -->
-    <header class="header" id="header">
-        <nav class="navbar container">
-            <a href="#home" class="logo">
-                <span class="logo-text">MN.</span>
-            </a>
-            
-            <ul class="nav-menu" id="nav-menu">
-                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
-                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
-                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
-                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
-                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-                <li class="nav-item">
-                    <a href="resume/Mohamed_Nabil_Resume.pdf" target="_blank" class="btn btn-primary nav-btn">Resume</a>
-                </li>
-            </ul>
-
-            <div class="hamburger" id="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </nav>
-    </header>
-
-    <main class="content-wrapper">
-        <!-- Hero Section -->
-        <section id="home" class="hero section">
-            <div class="container hero-container">
-                <div class="hero-content reveal-bottom">
-                    <p class="hero-greeting">Hi, I'm</p>
-                    <h1 class="hero-name glow-text">Mohamed Nabil S</h1>
-                    <h2 class="hero-title">
-                        <span class="text-gradient">Frontend Developer</span> <span class="divider">|</span> AI & Data Science Graduate
-                    </h2>
-                    <p class="hero-desc">
-                        I enjoy building real-world websites, AI-based projects, and modern responsive web applications with clean UI and practical functionality.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="#projects" class="btn btn-primary interactive-element">View Projects</a>
-                        <a href="resume/Mohamed_Nabil_Resume.pdf" target="_blank" class="btn btn-secondary interactive-element">Download Resume</a>
-                        <a href="#contact" class="btn btn-outline interactive-element">Contact Me</a>
-                    </div>
-                    <div class="hero-socials">
-                        <a href="https://github.com/Mohamednabil292638" target="_blank" class="social-icon interactive-element"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/mohamed-nabil-950104308" target="_blank" class="social-icon interactive-element"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="mailto:nabilsaids2026@gmail.com" class="social-icon interactive-element"><i class="fas fa-envelope"></i></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="about section">
-            <div class="container">
-                <div class="section-header reveal-bottom">
-                    <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
-                    <div class="title-line"></div>
-                </div>
-                
-                <div class="about-split">
-                    <div class="about-text-container glass-panel reveal-left">
-                        <p class="about-text-body">
-                            Hi, I'm Mohamed Nabil. My journey started with studying Artificial Intelligence and Data Science. While I loved learning how AI works, I quickly realized something important: even the best technology needs a beautiful and easy-to-use interface to be useful.
-                        </p>
-                        <p class="about-text-body">
-                            That realization sparked my love for Frontend Development. I started building websites and web applications, learning how to turn complex data into clean, modern designs. 
-                        </p>
-                        <p class="about-text-body">
-                            Today, I specialize in building responsive, premium, and user-friendly websites. Whether it's a personal portfolio or a full business dashboard, I love writing clean code and creating designs that leave a great first impression.
-                        </p>
-                    </div>
-                    
-                    <div class="about-visuals reveal-right">
-                        <div class="profile-image-container tilt-card">
-                            <img src="images/profile/profile.jpeg" alt="Mohamed Nabil S" class="about-img">
-                            <div class="img-overlay"></div>
-                        </div>
-                        <div class="stats-container">
-                            <div class="stat-badge glass-panel tilt-card">
-                                <h3 class="stat-num text-gradient">AI/DS</h3>
-                                <p class="stat-text">Background</p>
-                            </div>
-                            <div class="stat-badge glass-panel tilt-card">
-                                <h3 class="stat-num text-gradient">Real</h3>
-                                <p class="stat-text">Projects Built</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="skills section">
-            <div class="container">
-                <div class="section-header reveal-bottom">
-                    <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
-                    <div class="title-line"></div>
-                </div>
-                
-                <div class="skills-showcase">
-                    <!-- Frontend -->
-                    <div class="skill-category reveal-bottom">
-                        <h3 class="category-title">Frontend</h3>
-                        <div class="skill-grid">
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-html5-plain colored"></i>
-                                <span>HTML</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-css3-plain colored"></i>
-                                <span>CSS</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-javascript-plain colored"></i>
-                                <span>JavaScript</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Backend -->
-                    <div class="skill-category reveal-bottom" style="transition-delay: 0.1s;">
-                        <h3 class="category-title">Backend</h3>
-                        <div class="skill-grid">
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-python-plain colored"></i>
-                                <span>Python</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-flask-original colored"></i>
-                                <span>Flask</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-mysql-plain colored"></i>
-                                <span>MySQL</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- AI/Data -->
-                    <div class="skill-category reveal-bottom" style="transition-delay: 0.2s;">
-                        <h3 class="category-title">AI & Data</h3>
-                        <div class="skill-grid">
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-pandas-original colored"></i>
-                                <span>Pandas</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-numpy-original colored"></i>
-                                <span>NumPy</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="fas fa-chart-line custom-icon colored-gold"></i>
-                                <span>Tableau</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="fas fa-brain custom-icon colored-gold"></i>
-                                <span>ML</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="fas fa-network-wired custom-icon colored-gold"></i>
-                                <span>Deep Learning</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tools -->
-                    <div class="skill-category reveal-bottom" style="transition-delay: 0.3s;">
-                        <h3 class="category-title">Tools</h3>
-                        <div class="skill-grid">
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-git-plain colored"></i>
-                                <span>Git</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-github-original"></i>
-                                <span>GitHub</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="fas fa-server custom-icon colored-gold"></i>
-                                <span>Netlify</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="fas fa-cloud custom-icon colored-gold"></i>
-                                <span>Vercel</span>
-                            </div>
-                            <div class="skill-card glass-panel tilt-card">
-                                <i class="devicon-vscode-plain colored"></i>
-                                <span>VS Code</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="projects section">
-            <div class="container">
-                <div class="section-header reveal-bottom">
-                    <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
-                    <div class="title-line"></div>
-                </div>
-                
-                <div class="projects-grid">
-                    <!-- Project 1 -->
-                    <div class="project-item glass-panel tilt-card reveal-bottom">
-                        <div class="project-visual">
-                            <img src="images/projects/genslux-project.png" alt="GensLux PG Website" class="project-img">
-                            <div class="project-overlay">
-                                <a href="https://genslux-pg-website.vercel.app/" target="_blank" class="btn-icon interactive-element" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-                                <a href="https://github.com/Mohamednabil292638/mohamed-nabil-portfolio" target="_blank" class="btn-icon interactive-element" title="Source Code"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <div class="project-details">
-                            <h3 class="project-title">GensLux PG Website</h3>
-                            <div class="project-tags">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-item glass-panel tilt-card reveal-bottom" style="transition-delay: 0.1s;">
-                        <div class="project-visual">
-                            <img src="images/projects/resume-system.png" alt="Resume Management System" class="project-img">
-                            <div class="project-overlay">
-                                <a href="#" class="btn-icon interactive-element" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-                                <a href="#" class="btn-icon interactive-element" title="Source Code"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <div class="project-details">
-                            <h3 class="project-title">Resume Management & Job Matching System</h3>
-                            <div class="project-tags">
-                                <span>Python</span><span>Flask</span><span>MySQL</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="project-item glass-panel tilt-card reveal-bottom" style="transition-delay: 0.2s;">
-                        <div class="project-visual">
-                            <img src="images/projects/pneumonia-project.png" alt="Pneumonia Detection" class="project-img">
-                            <div class="project-overlay">
-                                <a href="#" class="btn-icon interactive-element" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-                                <a href="https://github.com/Mohamednabil292638/Pnemonia_Dataset" target="_blank" class="btn-icon interactive-element" title="Source Code"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <div class="project-details">
-                            <h3 class="project-title">Pneumonia Detection Using Deep Learning</h3>
-                            <div class="project-tags">
-                                <span>Python</span><span>Deep Learning</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 4 -->
-                    <div class="project-item glass-panel tilt-card reveal-bottom" style="transition-delay: 0.3s;">
-                        <div class="project-visual">
-                            <img src="images/projects/sales-dashboard.png" alt="Sales Data Dashboard" class="project-img">
-                            <div class="project-overlay">
-                                <a href="#" class="btn-icon interactive-element" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-                                <a href="#" class="btn-icon interactive-element" title="Source Code"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <div class="project-details">
-                            <h3 class="project-title">Sales Data Analysis & Business Dashboard</h3>
-                            <div class="project-tags">
-                                <span>Pandas</span><span>NumPy</span><span>Tableau</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 5 -->
-                    <div class="project-item glass-panel tilt-card reveal-bottom" style="transition-delay: 0.4s;">
-
-                        <div class="project-visual">
-                            <img src="smk-garments-ecommerce/assets/products/shirt-cotton-1.jpg" alt="S.M.K. Garments Ecommerce" class="project-img">
-                            <div class="project-overlay">
-                                <a href="https://smk-garments-ecommerce.netlify.app/" target="_blank" class="btn-icon interactive-element" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-                                <a href="https://github.com/Mohamednabil292638/smk-garments-ecommerce" target="_blank" class="btn-icon interactive-element" title="Source Code"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <div class="project-details">
-                            <h3 class="project-title">S.M.K. SHRI AYYAPPA GARMENTS – Premium Wholesale Ecommerce Website</h3>
-                            <div class="project-tags">
-                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>JSON</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 6 -->
-                    <div class="project-item glass-panel tilt-card reveal-bottom" style="transition-delay: 0.5s;">
-                        <div class="project-visual">
-                            <img src="images/projects/ResumePilot AI.png" alt="ResumePilot AI – AI-Powered Resume Analysis & ATS Optimization Platform" class="project-img" loading="lazy">
-                            <div class="project-overlay">
-                                <a href="https://resume-pilot-ai.netlify.app/" target="_blank" class="btn-icon interactive-element" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-                                <a href="https://github.com/Mohamednabil292638/resume-pilot-ai" target="_blank" class="btn-icon interactive-element" title="Source Code"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <div class="project-details">
-                            <h3 class="project-title">ResumePilot AI – AI-Powered Resume Analysis & ATS Optimization Platform</h3>
-                            <div class="project-tags">
-                                <span>Python</span><span>Flask</span><span>AI / NLP</span><span>SQLite</span><span>Chart.js</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- Experience Section -->
-        <section id="experience" class="experience section">
-            <div class="container">
-                <div class="section-header reveal-bottom">
-                    <h2 class="section-title">Professional <span class="text-gradient">Experience</span></h2>
-                    <div class="title-line"></div>
-                </div>
-                
-                <div class="timeline">
-                    <!-- Experience 1 -->
-                    <div class="timeline-item glass-panel reveal-bottom tilt-card">
-                        <div class="timeline-icon">
-                            <i class="fas fa-chart-pie"></i>
-                        </div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3 class="timeline-role">Data Analyst Intern</h3>
-                            </div>
-                            <h4 class="timeline-company">Livestream, Coimbatore</h4>
-                        </div>
-                    </div>
-
-                    <!-- Experience 2 -->
-                    <div class="timeline-item glass-panel reveal-bottom tilt-card" style="transition-delay: 0.1s;">
-                        <div class="timeline-icon">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3 class="timeline-role">Generative AI Intern</h3>
-                            </div>
-                            <h4 class="timeline-company">Zephyr Technology & Solutions, Bangalore</h4>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact section">
-            <div class="container">
-                <div class="section-header reveal-bottom">
-                    <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
-                    <div class="title-line"></div>
-                </div>
-                
-                <div class="contact-layout">
-                    <div class="contact-info reveal-left">
-                        <a href="mailto:nabilsaids2026@gmail.com" class="contact-card glass-panel tilt-card interactive-element">
-                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-                            <div class="contact-details">
-                                <span class="contact-label">Email</span>
-                                <span class="contact-value">nabilsaids2026@gmail.com</span>
-                            </div>
-                        </a>
-                        
-                        <a href="tel:+919043431844" class="contact-card glass-panel tilt-card interactive-element">
-                            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
-                            <div class="contact-details">
-                                <span class="contact-label">Phone</span>
-                                <span class="contact-value">+91 90434 31844</span>
-                            </div>
-                        </a>
-
-                        <a href="https://wa.me/919043431844" target="_blank" class="contact-card glass-panel tilt-card interactive-element whatsapp-card">
-                            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
-                            <div class="contact-details">
-                                <span class="contact-label">WhatsApp</span>
-                                <span class="contact-value">Chat with me</span>
-                            </div>
-                        </a>
-                    </div>
-                    
-                    <div class="contact-form-container reveal-right">
-                        <form class="glass-form glass-panel" id="contact-form">
-                            <div class="form-group">
-                                <input type="text" id="name" placeholder="Name" required>
-                                <span class="focus-bar"></span>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" id="email" placeholder="Email" required>
-                                <span class="focus-bar"></span>
-                            </div>
-                            <div class="form-group">
-                                <textarea id="message" rows="4" placeholder="Message" required></textarea>
-                                <span class="focus-bar"></span>
-                            </div>
-                            <button type="submit" class="btn btn-primary btn-block interactive-element">
-                                <span>Send Message</span> <i class="fas fa-paper-plane ml-5"></i>
-                            </button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-logo">MN.</div>
-            <div class="footer-socials">
-                <a href="https://github.com/Mohamednabil292638" target="_blank" class="social-link interactive-element"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/mohamed-nabil-950104308" target="_blank" class="social-link interactive-element"><i class="fab fa-linkedin-in"></i></a>
-            </div>
-            <p class="footer-text">&copy; <span id="year"></span> Mohamed Nabil S. Built with passion.</p>
+      <div class="hero-center">
+        <div class="greeting-row">
+          <span class="greeting-text" id="greetingText">Vanakkam, I'm</span>
+          <svg class="greet-arrow" viewBox="0 0 60 28" fill="none" aria-hidden="true">
+            <path d="M2 16 Q22 4 38 15 T54 14" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+            <path d="M47 8 L56 14 L48 21" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
         </div>
-    </footer>
 
-    <!-- Floating Actions -->
-    <a href="https://wa.me/919043431844" target="_blank" class="floating-btn whatsapp-floating interactive-element" title="WhatsApp Me">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-    
-    <button class="floating-btn scroll-top-btn interactive-element" id="scrollTopBtn" title="Back to Top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
+        <div class="figma-wrap">
+          <span class="fh tl"></span><span class="fh tr"></span>
+          <span class="fh bl"></span><span class="fh br"></span>
 
-    <!-- Vanilla Tilt for 3D Cards -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
-    
-    <!-- Custom JS -->
-    <script src="js/script.js"></script>
+          <span class="role-tag rt-java" style="--d:0.05s">☕ Java Full Stack</span>
+          <span class="role-tag rt-spring" style="--d:0.1s">🌱 Spring Boot</span>
+          <span class="role-tag rt-ai" style="--d:0.14s">🤖 AI &amp; ML</span>
+          <span class="role-tag rt-sql" style="--d:0.18s">🗄️ SQL &amp; APIs</span>
+          <span class="role-tag rt-genai" style="--d:0.22s">✨ GenAI</span>
+
+          <div class="hero-first">MOHAMED · S.</div>
+          <h1 class="hero-name" id="heroName">NABIL</h1>
+          <span class="hug-badge">Hug × Hug · Java + AI</span>
+        </div>
+
+        <p class="hero-sub">
+          I build clean <strong>Java backends</strong>, smart <strong>AI apps</strong>, and websites people actually <span class="wavy">enjoy using</span> — powered by coffee and curiosity.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#work" class="btn btn-orange">SEE MY 5 PROJECTS 🚀</a>
+          <button type="button" class="btn btn-yellow js-open-recruiter">⚡ 10-Sec Recruiter View</button>
+          <a href="./resume/Mohamed_Nabil_Resume.pdf" target="_blank" rel="noopener noreferrer" class="resume-hand-link">
+            or grab my résumé: <span>download ↓</span>
+          </a>
+        </div>
+
+        <div class="status-pill" aria-label="Availability status">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>OPEN TO WORK</span>
+          <span class="sep">·</span>
+          <span>BENGALURU, INDIA</span>
+          <span class="sep">·</span>
+          <span id="istClock">IST</span>
+        </div>
+
+        <div class="sticker-hint-bar">
+          <span>psst — drag any sticker around!</span>
+          <button type="button" class="reset-stickers-btn" id="resetStickersBtn">↺ Reset</button>
+        </div>
+      </div>
+
+      <!-- Cartoon Die-Cut Head Sticker (Cursor-Tracking + Click Speech Bubbles!) -->
+      <div class="sticker js-drag s-head" id="s-head" role="button" tabindex="0" aria-label="Mohamed Nabil cartoon avatar — click for a funny quote or drag me">
+        <div class="head-bubble" id="headBubble" role="status" aria-live="polite"></div>
+        <div class="head-tilt-inner" id="headTiltInner">
+          <img src="./images/nabil-head.png" alt="Cartoon sticker portrait of Mohamed Nabil" class="head-img" width="176" height="176" />
+        </div>
+        <span class="head-tap-hint">tap me! 😄</span>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ==================== -->
+    <section id="about" class="about paper">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left: Two Best Uploaded Real Photos as Tilted Polaroids -->
+          <div class="polaroid-stack reveal">
+            <figure class="polaroid" style="--prot:-4deg">
+              <span class="tape" aria-hidden="true"></span>
+              <img src="./images/nabil-formal.jpg" alt="Mohamed Nabil S. in a navy suit and glasses" loading="lazy" />
+              <figcaption class="polaroid-cap">formal mode: interview ready! 👔</figcaption>
+            </figure>
+            <figure class="polaroid" style="--prot:3.5deg">
+              <span class="tape tape-yellow" aria-hidden="true"></span>
+              <img src="./images/nabil-campus.jpg" alt="Mohamed Nabil S. smiling outdoors in a plaid shirt" loading="lazy" />
+              <figcaption class="polaroid-cap">me when the code works first try! 😎</figcaption>
+            </figure>
+          </div>
+
+          <!-- Center: Spiral Notepad Card with Serious / Real Talk Switch -->
+          <div class="notepad reveal">
+            <div class="spiral-rings" aria-hidden="true">
+              <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+              <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+              <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+              <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+            </div>
+            <div class="notepad-head">
+              <h2 class="notepad-title">A BIT ABOUT ME</h2>
+              <div class="mode-switch" role="group" aria-label="Switch bio tone">
+                <button type="button" class="mode-btn active js-about-mode" data-mode="funny" aria-pressed="true">😄 Real Talk</button>
+                <button type="button" class="mode-btn js-about-mode" data-mode="serious" aria-pressed="false">💼 Serious</button>
+              </div>
+            </div>
+
+            <div class="about-copy" id="aboutCopy"></div>
+
+            <div class="approach-list" id="approachList"></div>
+
+            <div class="quick-chips">
+              <span class="chip" style="background:#fde68a">☕ Java &amp; Spring Boot</span>
+              <span class="chip" style="background:#bfdbfe">🐍 Python &amp; FastAPI</span>
+              <span class="chip" style="background:#a7f3d0">🗄️ MySQL &amp; PostgreSQL</span>
+              <span class="chip" style="background:#fbcfe8">🤖 YOLO11 &amp; PyTorch</span>
+              <span class="chip" style="background:#ddd6fe">✨ GenAI &amp; Prompts</span>
+              <span class="chip" style="background:#fed7aa">⚛️ React &amp; Web</span>
+            </div>
+          </div>
+
+          <!-- Right: 3 Folded Sticky Notes -->
+          <div class="sticky-stack" id="stickyStats"></div>
+        </div>
+
+        <!-- Clickable Places Strip -->
+        <div class="places-wrap reveal">
+          <p class="places-heading">places I've learned &amp; shipped with ↓</p>
+          <div class="places-row" id="placesRow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. TOP 5 PROJECTS (YELLOW HIGHWAY!) ==================== -->
+    <section id="work" class="work">
+      <div class="container">
+        <div class="work-head-row">
+          <div>
+            <span class="sec-eyebrow" style="color:#141414">handpicked from 40+ GitHub repos ↓</span>
+            <h2 class="sec-title">TOP 5 BUILDS</h2>
+          </div>
+          <div class="road-controls">
+            <button type="button" class="btn btn-orange btn-sm" id="honkBtn">📯 Honk &amp; Boost!</button>
+            <span class="work-hint">scroll to drive →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dedicated Curved Road cleanly BELOW the title (ZERO overlap!) -->
+      <div class="road-track" aria-hidden="true">
+        <svg id="roadSvg" class="road-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <!-- Soft asphalt road curve -->
+          <path id="roadPath" d="M -20 76 C 240 24, 520 112, 820 56 C 1090 10, 1280 88, 1460 54" fill="none" stroke="#1f2937" stroke-width="34" stroke-linecap="round" />
+          <path d="M -20 76 C 240 24, 520 112, 820 56 C 1090 10, 1280 88, 1460 54" fill="none" stroke="#f8f4ea" stroke-width="3.5" stroke-dasharray="18 16" stroke-linecap="round" />
+        </svg>
+        <div class="road-rider" id="roadRider" title="Click to honk!">
+          <div class="rider-bubble" id="riderBubble">BEEP BEEP!</div>
+          <img src="./images/nabil-rider.png" alt="Cartoon Mohamed Nabil riding a scooter" />
+        </div>
+      </div>
+
+      <div class="container">
+        <!-- 3D Coverflow Carousel -->
+        <div class="stage-wrap" id="stageWrap">
+          <div class="stage" id="projectStage"></div>
+        </div>
+
+        <div class="pager">
+          <button type="button" class="pager-btn" id="prevProject" aria-label="Previous project">←</button>
+          <div class="pager-dots" id="pagerDots" role="tablist" aria-label="Project slides"></div>
+          <button type="button" class="pager-btn" id="nextProject" aria-label="Next project">→</button>
+          <span class="pager-count" id="pagerCount">01 / 05 · RIDAC AI</span>
+        </div>
+
+        <!-- More Cool Builds with Live Category Filter -->
+        <div class="bonus-section">
+          <div class="bonus-head">
+            <div>
+              <h3 class="bonus-title">MORE COOL BUILDS 🧪</h3>
+              <p style="font-size:0.9rem;opacity:0.85">Extra live demos, prototypes, team work &amp; fun experiments from my GitHub.</p>
+            </div>
+            <div class="filter-bar" role="group" aria-label="Filter bonus projects">
+              <button type="button" class="filter-pill active js-filter-btn" data-cat="all" aria-pressed="true">All (6)</button>
+              <button type="button" class="filter-pill js-filter-btn" data-cat="ai" aria-pressed="false">🤖 AI &amp; CV</button>
+              <button type="button" class="filter-pill js-filter-btn" data-cat="java" aria-pressed="false">☕ Java</button>
+              <button type="button" class="filter-pill js-filter-btn" data-cat="fullstack" aria-pressed="false">🌐 Web</button>
+            </div>
+          </div>
+          <div class="bonus-grid" id="bonusGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS TOOLBOX ==================== -->
+    <section id="skills" class="skills-sec paper">
+      <div class="container">
+        <span class="sec-eyebrow">logos + emojis — tap any skill to see where I used it! ↓</span>
+        <h2 class="sec-title">SKILL TOOLBOX</h2>
+        <p class="skills-sub">Everything I use to turn ideas into working apps, clean APIs, and smart AI tools — written in simple English.</p>
+        <div class="toolbox-grid" id="toolboxGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. EXPERIENCE, EDUCATION & CERTS ==================== -->
+    <section id="experience" class="xp-sec paper">
+      <div class="container">
+        <span class="sec-eyebrow">where I've clocked in &amp; shipped real work ↓</span>
+        <h2 class="sec-title">EXPERIENCE</h2>
+        <div class="timeline" id="xpList"></div>
+
+        <!-- Education / Roles / Engineering Style Sticky Notes -->
+        <div class="extras-grid" id="education">
+          <div class="sticky s-yellow extra-sticky reveal" style="--srot:-2deg;--rot:-2deg">
+            <span class="sticky-note" style="font-weight:800">EDUCATION · 2022 – 2026</span>
+            <h3>🎓 B.Tech — AI &amp; Data Science</h3>
+            <p><strong>Sengunthar Engineering College</strong><br />Graduated April 2026 · CGPA <strong>7.50 / 10</strong></p>
+            <div class="mini-tags">
+              <span class="mini-tag">AI &amp; ML</span>
+              <span class="mini-tag">DBMS &amp; SQL</span>
+              <span class="mini-tag">DSA</span>
+              <span class="mini-tag">Software Engg</span>
+            </div>
+          </div>
+
+          <div class="sticky s-pink extra-sticky reveal" style="--srot:1.8deg;--rot:1.8deg">
+            <span class="sticky-note" style="font-weight:800">OPEN TO ROLES</span>
+            <h3>🚀 What I Want To Build Next</h3>
+            <p>Looking for a great engineering team where I can ship reliable backends and smart AI features.</p>
+            <div class="mini-tags" id="rolesWrap"></div>
+          </div>
+
+          <div class="sticky s-green extra-sticky reveal" style="--srot:-1.5deg;--rot:-1.5deg">
+            <span class="sticky-note" style="font-weight:800">SUPERPOWERS</span>
+            <h3>💪 Strengths People Notice</h3>
+            <p>Clear problem-solving, patient debugging, clean database thinking, fast learning, and friendly teamwork.</p>
+            <div class="mini-tags">
+              <span class="mini-tag">Clean Code</span>
+              <span class="mini-tag">Fast Learner</span>
+              <span class="mini-tag">Bug Hunter</span>
+              <span class="mini-tag">Team Player</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications Shelf -->
+        <div class="certs-wrap" id="certs">
+          <span class="sec-eyebrow">badges collected along the way ↓</span>
+          <h3 class="bonus-title" style="margin-top:4px">CERTIFICATIONS &amp; TRAINING</h3>
+          <div class="certs-grid" id="certsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT & FOOTER ==================== -->
+    <div class="hazard" aria-hidden="true"></div>
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="contact-title">LET'S BUILD<br />SOMETHING.</h2>
+        <p class="contact-tanglish">vaanga, serndhu build pannalaam 💛 (come, let's build something cool together!)</p>
+
+        <div class="contact-grid">
+          <!-- Illustrated Bike Polaroid -->
+          <figure class="polaroid contact-polaroid reveal" style="--prot:-4deg">
+            <span class="tape tape-yellow" aria-hidden="true"></span>
+            <img src="./images/office-polaroid.jpg" alt="Cartoon illustration of Mohamed Nabil riding a yellow-green scooter down a sunny Bengaluru street" loading="lazy" />
+            <figcaption class="polaroid-cap">on my way to your office! 🏍️</figcaption>
+          </figure>
+
+          <!-- Postcard -->
+          <div class="postcard reveal">
+            <div class="postage-stamp" aria-hidden="true">
+              <strong>₹5</strong>
+              <span>BENGALURU<br />INDIA · IST</span>
+            </div>
+            <p class="postcard-to">to: you, the awesome person reading this 👋</p>
+            <div class="postcard-email-row">
+              <a href="mailto:mohamednabils2026@gmail.com" class="email-text">mohamednabils2026@gmail.com</a>
+              <button type="button" class="btn btn-yellow btn-sm js-copy-email">📋 Copy Email</button>
+            </div>
+            <p class="postcard-note">
+              Got a Java, Full Stack, Backend, or AI/ML role — or a cool idea you want to build? Drop me an email, WhatsApp, or call anytime. I reply fast!
+            </p>
+            <div class="postcard-actions">
+              <a href="mailto:mohamednabils2026@gmail.com?subject=Hi%20Mohamed%20Nabil!%20Let's%20Connect" class="btn btn-orange btn-sm">✉️ Send Email</a>
+              <a href="https://wa.me/919043431844" target="_blank" rel="noopener noreferrer" class="btn btn-green btn-sm">💬 WhatsApp</a>
+              <a href="tel:+919043431844" class="btn btn-sm">📞 Call Me</a>
+              <a href="./resume/Mohamed_Nabil_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-yellow btn-sm">📄 Resume</a>
+              <a href="https://www.linkedin.com/in/mohamed-nabil-s-950104308/" target="_blank" rel="noopener noreferrer" class="btn btn-blue btn-sm">LinkedIn ↗</a>
+              <a href="https://github.com/Mohamednabil292638" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div>
+            <strong>© <span id="year">2026</span> Mohamed Nabil S.</strong>
+            <div style="font-family:var(--f-mono);font-size:0.74rem;opacity:0.75;margin-top:4px">Built with clean HTML, CSS &amp; JS · Press Ctrl+K for shortcuts</div>
+          </div>
+          <p class="foot-motto">konjam fast-ah, romba clean-ah ☕<br /><span style="font-size:0.95rem;opacity:0.8">(quick to learn, clean to code)</span></p>
+          <div class="foot-right">
+            <button type="button" class="btn btn-yellow btn-sm" id="backToTop">Top ↑</button>
+            <button type="button" class="foot-chai" id="footChai" title="Tap the chai cup 5 times!" aria-label="Steaming chai cup easter egg"></button>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== MODALS (<dialog>) ==================== -->
+  <!-- 1. Project Case Study Deep Dive -->
+  <dialog id="caseDialog" class="neo-dialog" aria-labelledby="caseTitle">
+    <div class="dialog-head">
+      <h3 id="caseTitle">Project Details</h3>
+      <button type="button" class="dialog-close" aria-label="Close modal">✕</button>
+    </div>
+    <div class="dialog-body" id="caseBody"></div>
+  </dialog>
+
+  <!-- 2. Recruiter 10-Second Quick View -->
+  <dialog id="recruiterDialog" class="neo-dialog" aria-labelledby="recTitle">
+    <div class="dialog-head">
+      <h3 id="recTitle">⚡ 10-Second Recruiter Summary</h3>
+      <button type="button" class="dialog-close" aria-label="Close modal">✕</button>
+    </div>
+    <div class="dialog-body">
+      <p><strong>Who:</strong> Mohamed Nabil S. — B.Tech AI &amp; Data Science (2026, CGPA 7.50), Bengaluru, India.</p>
+      <p><strong>Core Stack:</strong> Java, Spring Boot, JPA/Hibernate, REST APIs, JWT, MySQL, PostgreSQL, React, Python, FastAPI, Flask, PyTorch, YOLO11, Scikit-learn, GenAI, Docker.</p>
+      <p><strong>Experience:</strong> Generative AI Intern @ Zephyr Tech (Jul–Aug 2025) · Data Analytics Intern @ Livestream Technologies (Dec 2024–Jan 2025).</p>
+      <p><strong>Standout Numbers:</strong> 99.44% defect classifier accuracy (RIDAC, 6,815 crops) · 15-device FastAPI/Grafana monitor · Live ResumePilot AI SaaS · Live SMK Garments storefront + Playwright tests · Spring Boot StayNest booking API.</p>
+      <div class="p-actions">
+        <a href="./resume/Mohamed_Nabil_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-orange">📄 Download Resume</a>
+        <button type="button" class="btn btn-yellow js-copy-email">📋 Copy Email</button>
+        <a href="https://www.linkedin.com/in/mohamed-nabil-s-950104308/" target="_blank" rel="noopener noreferrer" class="btn btn-blue">LinkedIn ↗</a>
+        <a href="https://github.com/Mohamednabil292638" target="_blank" rel="noopener noreferrer" class="btn btn-dark">GitHub ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 3. Ctrl+K Quick Command Palette -->
+  <dialog id="cmdDialog" class="neo-dialog cmd-dialog" aria-labelledby="cmdTitle">
+    <div class="dialog-head">
+      <h3 id="cmdTitle">⌨️ Quick Actions</h3>
+      <button type="button" class="dialog-close" aria-label="Close menu">✕</button>
+    </div>
+    <div class="dialog-body">
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </dialog>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/illustrations.js"></script>
+  <script src="./js/effects.js"></script>
+  <script src="./js/app.js"></script>
 </body>
 </html>
